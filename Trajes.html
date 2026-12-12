@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trajes de SVR 2011 | PS2</title>
+<style>
+body{background:#12161c;color:#ecf0f6;font:16px/1.5 system-ui;margin:4% auto;width:min(94%,1150px)}
+h1,h2{line-height:1.15}h1{font-size:clamp(28px,4vw,48px);margin:.3em 0}
+small,code{color:#89dbca}small{font-weight:bold;letter-spacing:.13em}
+p{color:#b9c6d6;max-width:75ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px}
+a{background:#23272d;color:inherit;text-decoration:none;display:block;border-radius:9px;padding:12px}a:hover{outline:2px solid #89dbca}img{display:block;width:100%;margin:5px 0 10px}b{display:block}h2{margin-top:1.5em}code{font-size:14px}
+</style><div style="display:flex;flex-wrap:wrap;gap:18px;padding:16px 3%;background:#111c2a;font:600 15px system-ui;border-bottom:1px solid #344254"><a style="color:#ced9ed;text-decoration:none" href="index.html">Início</a><a style="color:#ced9ed;text-decoration:none" href="IDs.html">Personagens</a><a style="color:#ced9ed;text-decoration:none" href="Animacoes.html">Animações</a><a style="color:#75e6cc;text-decoration:none" href="Trajes.html">Trajes</a></div>
+<small>SVR 2011 &nbsp; / &nbsp; PLAYSTATION 2 &nbsp; / &nbsp; CH2.PAC</small>
+<h1>Trajes de luta e de entrada</h1>
+<p>Modelos renderizados com as texturas originais, sem a camada de dano. Clique em um modelo para ampliar. As dimensões indicam a textura do rosto.</p>
+<h2>CM Punk</h2>
+<p>O menu tem duas entradas de traje para o personagem 131. A segunda usa o nome T-Shirt e dispensa o Reward 78. As imagens de 13104 e 13112 são idênticas nesta vista.</p>
+<p>Em Play → One on One → Normal Match, selecione CM Punk com X. Pressione Quadrado para abrir Advanced. Em Change Attire, pressione direita até T-Shirt. Confirme com X e escolha Ready. O retrato permanece sem camisa, mas a camiseta aparece na luta.</p>
+<section><a href="selecao.png"><img src="selecao.png" alt="Seleção da camiseta">Change Attire</a><a href="combate.png"><img src="combate.png" alt="CM Punk com camiseta em combate">Combate contra Randy Orton</a></section><section id="punk"></section>
+<h2>Shawn Michaels</h2>
+<p>A tabela do personagem 145 contém apenas Original Attire. O modelo 14504 usa uma camiseta DX e chapéu. Não identifiquei a roupa civil mencionada na mensagem do Reward 79.</p>
+<section id="hbk"></section>
+<script>
+for(const [id,title,res] of [[13101,'Luta',128],[13102,'Luta',256],[13104,'Camiseta',256],[13111,'Camiseta',128],[13112,'Camiseta',256],[14501,'Luta',128],[14502,'Luta',256],[14504,'DX com chapéu',128]]){
+ const file='000'+id+'.png';
+ document.getElementById(id<14000?'punk':'hbk').insertAdjacentHTML('beforeend','<a href="'+file+'"><code>000'+id+'</code><img src="'+file+'" alt="'+title+'"><b>'+title+'</b>'+res+' × '+(id===14504?256:res)+' px</a>')
+}
+</script></html>
+
